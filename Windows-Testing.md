@@ -9,6 +9,8 @@ Download from the app store: <https://itunes.apple.com/us/app/microsoft-remote-d
 
 This is like VNC but for windows.
 
+<img src="remote_desktop.png">
+
 2) Signin to Amazon (Sandbox account)
 
 Go to <https://console.aws.amazon.com> and sign in.
@@ -40,11 +42,11 @@ Grab the ip address via the instance listing:
 - Save the configuration
 - Click it to start the machine
 
-<img src="https://cloud.githubusercontent.com/assets/20300/4122946/89a9d074-32c9-11e4-835c-bf70a07b4e86.png" width="400">
+<img src="desktop_config.png" width="400">
 
 Note, windows ami's not created by cfn-ci the password will be different, but you can fetch it from the AWS console:
 
-<img src="https://cloud.githubusercontent.com/assets/20300/4122975/cb87f70a-32c9-11e4-924a-96c0027a5689.png" width="300">
+<img src="get_password.png" width="300">
 
 TODO:
 
