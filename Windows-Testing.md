@@ -55,7 +55,23 @@ Note, for windows ami's not created by cfn-ci the password will be different, bu
 
 Once logged into the machine, disable enhanced security <http://blog.blksthl.com/2012/11/28/how-to-disable-ie-enhanced-security-in-windows-server-2012/>
 
-6) Install software and test
+6) Learn your way around
+
+ - By default the Remote Desktop will open in full screen view. It's usually better to disable full screen and instead use `scaled` mode. Do this by:
+  - Choosing `Window > Full Screen` to disable full screen mode
+  - Choosing `Window > Scaling` to enable scaling mode
+ - Hitting the command (or ⌘) toggles between the desktop view and the "start" screen
+ - Ctrl or command click may not work to emulate a mouse right-click so use a two-finger tap to bring up contextual menus on windows.
+ - There are two ways to open a terminal, one is:
+   - Open the `File Explorer` by clicking on the folder icon pinned to the taskbar
+   - Then, within a given directory, press `shift` + two-finger tap and then choose `Open command window here`
+   - Then type `cd c:\` to get to the root of the drive
+ - The other way is to use powershell:
+   - Click the powershell icon icon pinned to the taskbar
+   - Within the powershell terminal type `cmd`
+ - Copy and paste between OSX and the remote desktop should work. If not try rebooting the instance just by shutting it down and restarting it in the AWS console.
+
+7) Install software and test
 
 You'll likely want to install chrome, download studio, then test.
 
@@ -65,9 +81,6 @@ For more involved testing you can install sublime text for windows. See the goch
 
  - You will see a certificate warning when first connecting via RDP - this is normal
  - Only one person can log into a machine at once using RDP. So, if you get logged out all of a sudden, try logging back in and you'll kick off the person that previously bumped you.
- - Ctrl or command click may not work to emulate a mouse right-click so use a two-finger tap to bring up contextual menus on windows.
- - Hitting the command (or ⌘) toggles between the desktop view and the "start" screen
- - Copy and paste between OSX and the remote desktop should work. If not try rebooting the instance just by shutting it down and restarting it in the AWS console.
  - Even after modifying the IE security settings I found it impossible to download Google Chrome via IE. The Chrome download pages uses some javascript:void(0) trick that may be the breakage - or politics. Either way my workaround was to 1) download the windows version via my local OS X machine (https://www.google.com/chrome/browser/?platform=win), 2) grab the URL manually from the chrome downloads page (chrome://downloads/), and then copy n paste that into IE.
  - You may need to install software that requires a reboot. No problem: it is safe to restart the instance and the data will be persisted (as long as you just `stop` the instance and do not `terminate` it).
 
