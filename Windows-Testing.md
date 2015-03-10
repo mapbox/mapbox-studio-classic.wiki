@@ -29,9 +29,9 @@ To configure the AMI:
 - For `Step 5: Tag Instance` give the instance a name like `yourname/windows-studio-testing`
 - Then click `Review and Launch`, then `Launch`
 
-3) Get IP address of the machine
+3) Get public DNS of the machine
 
-Grab the ip address via the instance listing:
+Grab the public DNS via the instance listing:
 
 <img src="get_ip_address.png" width="400">
 
@@ -39,11 +39,11 @@ Grab the ip address via the instance listing:
 
 - Create a new "RDP Desktop" configuration
 - User is `Administrator` and `Password` is `Plato1234` (this is pre-configured by <https://github.com/mapbox/cfn-ci/blob/windows/ami/cfn-ami-win2012-vs2014.template#L46>)
-- Put the ip address into the `PC Name` field
+- Put the public DNS address into the `PC Name` field
 - Save the configuration
 - Click it to start the machine
 
-Note: everytime you restart this instance you'll need to edit this config with the new ip address but the credentials will stay the same.
+Note: every time you restart this instance you'll need to edit this config with the new ip address but the credentials will stay the same.
 
 <img src="desktop_config.png" width="400">
 
