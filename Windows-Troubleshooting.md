@@ -2,8 +2,8 @@
   * Describe your problem
   * A Perfect Test Case
 * Crash / Startup Problem
-  * Share your logs](#share-your-logs)
-  * Share your logs](Windows-Troubleshooting#share-your-logs)
+  * [Share your logs](#share-your-logs)
+  * [Share your logs](Windows-Troubleshooting#share-your-logs)
 
 
 # First Steps
