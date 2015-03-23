@@ -1,1 +1,83 @@
-asdf
+# First Steps
+
+## Describe your problem
+
+Keep it short and simple, but include as much details as possible.
+Is your question about a crash/startup or performance problem?
+e.g.
+```
+------ WHAT'S YOUR ENVIRONMENT?
+I'm on a French Windows 8.1 64bit.
+I downloaded the 64bit installer, version 0.2.8, 
+from https://www.mapbox.com/mapbox-studio/
+
+------ WHAT'S YOUR DATA?
+I have a 543MB shapefile.
+The shapefile has 47 attribute columns, the string 
+attributes contain French characters.
+The projection of the shape file is 
+EPSG:7413 (Lambert zone III + NGF IGN69)
+http://spatialreference.org/ref/epsg/7413/
+
+------ WHAT HAVE YOU DONE SO FAR?
+I've added the shape file to a source project and saved it?
+I exported to MBTiles, but the export is very slow, 1 tiles / sec.
+
+------ WHAT DO YOU WANT TO ACHIEVE?
+How can I make the export faster?
+```
+
+## A Perfect Test Case
+
+If your issue is data related, it would be great help if you provide a "perfect test case".
+That's a detailed description of the process, like above, plus a __small__, __portable__, simple package, that includes everything needed to reproduce the problem: e.g.
+* data
+* styles
+* custom code
+
+Read more about perfect test cases here: 
+https://github.com/mapnik/mapnik/wiki/A-perfect-testcase
+
+# Crash / Startup - Problem
+
+## Share your logs
+
+* open File Explorer
+* paste `%USERPROFILE%\.mapbox-studio` into address bar
+* locate
+  * `app.log`
+  * `shell.log`
+* [put them into a gist](https://gist.github.com/) (and link to it) when they are big, or paste them into your issue
+
+## Things to try
+
+### Delete config files
+
+* make sure via Task Manager (Processes tab), there are no running zombie processes of `node.exe` or `mapboxstudio.exe`
+  * kill them via `Right Click` -> `End Process Tree`
+  * start with `node.exe`, that should normally also kill the other processes
+* paste `%USERPROFILE%\.mapbox-studio` into File Explorer's address bar and delete
+  * `app.db`
+  * `app.db.compacted`, if there is one
+* restart Mapbox Studio
+
+### Start Mapbox Studio from the commandline
+
+* open command prompt:
+  * Press `WindowsKey+R`
+  * type `cmd`
+  * press `ENTER`
+* type `cd "C:\Program Files\mapbox-studio\resources\app"`, ENTER
+* type `vendor\node index.js`, ENTER
+* share the messages that appear in the console
+
+### Reinstall Mapbox Studio
+
+* reboot
+* execute the installer again (will ask you to un-install)
+
+# Performance Problem
+
+## Shape Files
+
+## PostGIS
