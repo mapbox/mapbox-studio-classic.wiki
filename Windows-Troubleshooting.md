@@ -1,10 +1,10 @@
 * [First Steps](#first-steps)
   * Describe your problem
   * A Perfect Test Case
-* Crash / Startup Problem
+* [Crash / Startup - Problem](#crash--startup---problem)
   * [Share your logs](#share-your-logs)
-  * [Share your logs](Windows-Troubleshooting#share-your-logs)
 
+{"gitdown": "contents"}
 
 # First Steps
 
