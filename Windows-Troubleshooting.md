@@ -1,3 +1,10 @@
+* auto-gen TOC:
+{:toc}
+
+* First Steps
+  * Describe your problem
+
+
 # First Steps
 
 ## Describe your problem
@@ -8,14 +15,14 @@ e.g.
 ```
 ------ WHAT'S YOUR ENVIRONMENT?
 I'm on a French Windows 8.1 64bit.
-I downloaded the 64bit installer, version 0.2.8, 
+I downloaded the 64bit installer, version 0.2.8,
 from https://www.mapbox.com/mapbox-studio/
 
 ------ WHAT'S YOUR DATA?
 I have a 543MB shapefile.
-The shapefile has 47 attribute columns, the string 
+The shapefile has 47 attribute columns, the string
 attributes contain French characters.
-The projection of the shape file is 
+The projection of the shape file is
 EPSG:7413 (Lambert zone III + NGF IGN69)
 http://spatialreference.org/ref/epsg/7413/
 
@@ -35,7 +42,7 @@ That's a detailed description of the process, like above, plus a __small__, __po
 * styles
 * custom code
 
-Read more about perfect test cases here: 
+Read more about perfect test cases here:
 https://github.com/mapnik/mapnik/wiki/A-perfect-testcase
 
 # Crash / Startup - Problem
