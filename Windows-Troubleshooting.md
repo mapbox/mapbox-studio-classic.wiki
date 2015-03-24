@@ -71,6 +71,7 @@ https://github.com/mapnik/mapnik/wiki/A-perfect-testcase
 
 ### Delete Mapbox Studio's memory of last used directory
 
+Problem: https://github.com/mapbox/mapbox-studio/issues/1159
 If there are errors about wrong paths when adding data, make sure that there are no running instances of Mapbox Studio (see above), then
 
 * open File Explorer
