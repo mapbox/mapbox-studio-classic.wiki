@@ -98,4 +98,39 @@ If there are errors about wrong paths when adding data, make sure that there are
 
 ## Shape Files
 
+TODO: add QGIS screenhot
+check it your shapefiles contain invalid data
+```python
+import os
+from PyQt4.QtCore import QVariant
+
+lyr = iface.activeLayer()
+if lyr is None:
+    raise Exception('select layer in TOC')
+
+skip_cnt = 0
+for in_feat in lyr.getFeatures():
+    in_geom = in_feat.geometry()
+    if in_geom is None:
+        print in_feat.id(), 'NULL geometry, skipped'
+        skip_cnt += 1
+        continue
+    if not in_geom.isGeosValid ():
+        print in_feat.id(), 'NOT geos valid, skipped'
+        skip_cnt += 1
+        continue
+    geom_errors = in_geom.validateGeometry()
+    if len(geom_errors) > 0:
+        print in_feat.id(), 'geometry NOT valid:'
+        for geom_error in geom_errors:
+            print geom_error.what()
+        print in_feat.id(), 'skipped'
+        skip_cnt += 1
+
+print 'orig feature count', lyr.dataProvider().featureCount()
+print 'skipped:', skip_cnt
+print 'finished'
+```
+
+
 ## PostGIS
