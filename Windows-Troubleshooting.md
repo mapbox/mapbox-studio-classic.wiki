@@ -69,6 +69,15 @@ https://github.com/mapnik/mapnik/wiki/A-perfect-testcase
   * `app.db.compacted`, if there is one
 * restart Mapbox Studio
 
+### Delete Mapbox Studio's memory of last used directory
+
+If there are errors about wrong paths when adding data, make sure that there are no running instances of Mapbox Studio (see above), then
+
+* open File Explorer
+* paste %USERPROFILE%\AppData\Roaming\mapbox-studio into the address bar
+* delete folder Local Storage
+
+
 ### Start Mapbox Studio from the commandline
 
 * open command prompt:
