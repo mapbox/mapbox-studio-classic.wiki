@@ -99,6 +99,17 @@ If there are errors about wrong paths when adding data, make sure that there are
 ## Shape Files
 
 TODO: add QGIS screenhot
+
+```
+ogr2ogr -f "ESRI Shapefile" out.shp in.shp -s_srs EPSG:<CURRENT-EPSG-CODE> -t_srs EPSG:3857
+```
+`-skipfailures`
+
+```
+ogr2ogr out.shp in.shp -lco ENCODING=UTF-8
+```
+
+
 check it your shapefiles contain invalid data
 ```python
 import os
