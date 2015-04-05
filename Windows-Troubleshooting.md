@@ -106,8 +106,17 @@ If the above did not work, try:
 TODO: add QGIS screenhot
 
 ```
+ogr2ogr -f "ESRI Shapefile" out.shp in.shp t_srs EPSG:3857
+```
+
+```
+ ogrinfo -al -so westminster_const_region-orig.shp
+```
+
+```
 ogr2ogr -f "ESRI Shapefile" out.shp in.shp -s_srs EPSG:<CURRENT-EPSG-CODE> -t_srs EPSG:3857
 ```
+
 `-skipfailures`
 
 ```
