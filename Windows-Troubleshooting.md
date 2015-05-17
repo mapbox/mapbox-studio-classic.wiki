@@ -55,7 +55,7 @@ https://github.com/mapnik/mapnik/wiki/A-perfect-testcase
 * locate
   * `app.log`
   * `shell.log`
-* [put them into a gist](https://gist.github.com/) (and link to it) when they are big, or paste them into your issue
+* __paste them into your issue or [put them into a gist](https://gist.github.com/) (and link to it) when they are big__
 
 ## Things to try
 
@@ -92,7 +92,7 @@ If there are errors about wrong paths when adding data, make sure that there are
 If the above did not work, try:
 * type `cd "C:\Program Files\mapbox-studio\resources\app"`, ENTER
 * type `vendor\node index.js`, ENTER
-* share the messages that appear in the console
+* **share the messages that appear in the console**
 
 ### Reinstall Mapbox Studio
 
