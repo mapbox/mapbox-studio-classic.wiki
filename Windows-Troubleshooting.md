@@ -87,7 +87,7 @@ If there are errors about wrong paths when adding data, make sure that there are
   * press `ENTER`
 * type `cd "C:\Program Files\mapbox-studio`
 * type `mapbox-studio.exe` enter
-* share the messages that appear in the console
+* **share the messages that appear in the console**
 
 If the above did not work, try:
 * type `cd "C:\Program Files\mapbox-studio\resources\app"`, ENTER
